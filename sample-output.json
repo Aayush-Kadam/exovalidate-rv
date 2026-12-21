@@ -1,0 +1,323 @@
+[
+  {
+    "kernel": "white",
+    "period": 0.5782723743826901,
+    "train": 19,
+    "middle": 5,
+    "final": 8,
+    "excluded": 0,
+    "delta": -4.481366458228809,
+    "later": 6.015837372949534,
+    "reversal": true,
+    "scaled": -1.1158721905334228,
+    "partial": -2.23620933866371,
+    "singles": [
+      {
+        "removed": [
+          "2403"
+        ],
+        "delta": -4.471224750054612,
+        "reversal": false
+      },
+      {
+        "removed": [
+          "2411"
+        ],
+        "delta": -0.6148857384348094,
+        "reversal": false
+      },
+      {
+        "removed": [
+          "2412"
+        ],
+        "delta": -3.553905462626,
+        "reversal": false
+      },
+      {
+        "removed": [
+          "2420"
+        ],
+        "delta": -4.49430813066102,
+        "reversal": false
+      },
+      {
+        "removed": [
+          "2421"
+        ],
+        "delta": -5.045546829609121,
+        "reversal": false
+      }
+    ],
+    "warning": 2,
+    "levels": [
+      {
+        "size": 1,
+        "subsets": 5,
+        "reversals": 0,
+        "low": [
+          -5.045546829609121,
+          [
+            "2421"
+          ]
+        ],
+        "high": [
+          -0.6148857384348094,
+          [
+            "2411"
+          ]
+        ]
+      },
+      {
+        "size": 2,
+        "subsets": 10,
+        "reversals": 1,
+        "low": [
+          -5.0754621118220005,
+          [
+            "2420",
+            "2421"
+          ]
+        ],
+        "high": [
+          0.7293322504402706,
+          [
+            "2411",
+            "2412"
+          ]
+        ]
+      }
+    ],
+    "omit_instrument": {},
+    "proof_error": 5.329070518200751e-15,
+    "visits": [
+      2422.742125,
+      2432.807239,
+      2457.716902
+    ],
+    "visit_instruments": [
+      "single",
+      "single",
+      "single"
+    ],
+    "forecast_gain": [
+      1.6080479486264667,
+      2.603689249736763,
+      3.4361352337733324
+    ],
+    "visit_delta": 4.6413166346420525
+  },
+  {
+    "kernel": "red",
+    "period": 0.5782723743826901,
+    "train": 19,
+    "middle": 5,
+    "final": 8,
+    "excluded": 0,
+    "delta": -1.7673233126006558,
+    "later": 0.9665720645306237,
+    "reversal": true,
+    "scaled": -1.2769466934430582,
+    "partial": -1.5022575212892895,
+    "singles": [
+      {
+        "removed": [
+          "2403"
+        ],
+        "delta": -1.6466888731276583,
+        "reversal": false
+      },
+      {
+        "removed": [
+          "2411"
+        ],
+        "delta": -0.4026897107360661,
+        "reversal": false
+      },
+      {
+        "removed": [
+          "2412"
+        ],
+        "delta": -1.7232047693974266,
+        "reversal": false
+      },
+      {
+        "removed": [
+          "2420"
+        ],
+        "delta": -1.7452294939128254,
+        "reversal": false
+      },
+      {
+        "removed": [
+          "2421"
+        ],
+        "delta": -1.9578671070942661,
+        "reversal": false
+      }
+    ],
+    "warning": 2,
+    "levels": [
+      {
+        "size": 1,
+        "subsets": 5,
+        "reversals": 0,
+        "low": [
+          -1.9578671070942661,
+          [
+            "2421"
+          ]
+        ],
+        "high": [
+          -0.4026897107360661,
+          [
+            "2411"
+          ]
+        ]
+      },
+      {
+        "size": 2,
+        "subsets": 10,
+        "reversals": 1,
+        "low": [
+          -1.9324555358774447,
+          [
+            "2420",
+            "2421"
+          ]
+        ],
+        "high": [
+          0.24088578798887816,
+          [
+            "2411",
+            "2412"
+          ]
+        ]
+      }
+    ],
+    "omit_instrument": {},
+    "proof_error": 5.329070518200751e-15,
+    "visits": [
+      2422.742125,
+      2432.807239,
+      2457.716902
+    ],
+    "visit_instruments": [
+      "single",
+      "single",
+      "single"
+    ],
+    "forecast_gain": [
+      0.6213192534025167,
+      1.1182893580314281,
+      1.4390945437718725
+    ],
+    "visit_delta": 2.5592311066900457
+  },
+  {
+    "kernel": "rotation",
+    "period": 0.5782723743826901,
+    "train": 19,
+    "middle": 5,
+    "final": 8,
+    "excluded": 0,
+    "delta": -1.9413198588593676,
+    "later": -0.35059470844009155,
+    "reversal": false,
+    "scaled": -1.2978677552500666,
+    "partial": -1.5873173745159421,
+    "singles": [
+      {
+        "removed": [
+          "2403"
+        ],
+        "delta": -1.8835606892274352,
+        "reversal": false
+      },
+      {
+        "removed": [
+          "2411"
+        ],
+        "delta": -0.47140512878650753,
+        "reversal": false
+      },
+      {
+        "removed": [
+          "2412"
+        ],
+        "delta": -1.949538726663743,
+        "reversal": false
+      },
+      {
+        "removed": [
+          "2420"
+        ],
+        "delta": -1.9243496038574097,
+        "reversal": false
+      },
+      {
+        "removed": [
+          "2421"
+        ],
+        "delta": -2.211515776921356,
+        "reversal": false
+      }
+    ],
+    "warning": 2,
+    "levels": [
+      {
+        "size": 1,
+        "subsets": 5,
+        "reversals": 0,
+        "low": [
+          -2.211515776921356,
+          [
+            "2421"
+          ]
+        ],
+        "high": [
+          -0.47140512878650753,
+          [
+            "2411"
+          ]
+        ]
+      },
+      {
+        "size": 2,
+        "subsets": 10,
+        "reversals": 1,
+        "low": [
+          -2.2305523244938374,
+          [
+            "2412",
+            "2421"
+          ]
+        ],
+        "high": [
+          0.09356651458047871,
+          [
+            "2411",
+            "2412"
+          ]
+        ]
+      }
+    ],
+    "omit_instrument": {},
+    "proof_error": 7.105427357601002e-15,
+    "visits": [
+      2422.742125,
+      2457.716902,
+      2429.761751
+    ],
+    "visit_instruments": [
+      "single",
+      "single",
+      "single"
+    ],
+    "forecast_gain": [
+      0.8605863525087624,
+      1.1413525514514156,
+      1.319449755972262
+    ],
+    "visit_delta": -1.4770845163251174
+  }
+]

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exovalidate-rv"
+version = "2.1.0"
+description = "Grouped sensitivity analysis of fixed radial-velocity forecasts"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.scripts]
+exovalidate = "exovalidate.__main__:main"
+exovalidate-replay = "exovalidate.cli:main"
+
+[tool.setuptools]
+packages = ["exovalidate"]
+include-package-data = false

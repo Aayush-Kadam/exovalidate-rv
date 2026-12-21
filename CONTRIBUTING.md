@@ -1,0 +1,2 @@
+# Contributing
+Report the version, OS, Python version, minimal synthetic input, command, expected result and actual result. Do not post proprietary observations. Include a regression test with each numerical fix. Preserve the distinction between frozen forecast sensitivity and model refitting. For new benchmark datasets provide original citations, units, redistribution terms, input hashes and the rule used for selection. Run python -m unittest -v before proposing changes. Coordinate licensing with the project lead before contributing.

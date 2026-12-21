@@ -1,0 +1,102 @@
+{
+  "7CMa_1_AAT.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/7CMa_1_AAT.vels",
+    "sha256": "436ac36c73ab8e317369f3a0299c457e7ccda2f5a2e82d7c376fd8946263aa78",
+    "reference": "# reference = WITTENMYER ET AL. 2011 (ARXIV, 1111, 1007)"
+  },
+  "GJ832_1_AAT.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/GJ832_1_AAT.vels",
+    "sha256": "489ae196d5340a02c99acdaece7def0d354d2a05baef3650a068e3d375c88fe1",
+    "reference": "# reference = BAILEY ET AL. 2009 (APJ, 690, 743)"
+  },
+  "HD142_1_AAT.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/HD142_1_AAT.vels",
+    "sha256": "b58f30796001ecae2a44596a562df595b2844812708072f69025fc71de6f92c1",
+    "reference": "# reference = BUTLER ET AL. 2006 (APJ, 646, 505)"
+  },
+  "14Her_1_KECK.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/14Her_1_KECK.vels",
+    "sha256": "0db6ee4293441f81c8c3ba1d9d18eb5b58db6ba756f9e17bfdbb9fe5cfcc0fde",
+    "reference": "# reference = BUTLER ET AL. 2006 (APJ, 646, 505)"
+  },
+  "GJ849_1_KECK.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/GJ849_1_KECK.vels",
+    "sha256": "4ef0baa592ceb5e63e8119d8956ac59881489237d54de7c56b9fa19dc797f47a",
+    "reference": "# reference = BUTLER ET AL. 2006 (PASP, 118, 1685)"
+  },
+  "51Peg_1_LICK.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/51Peg_1_LICK.vels",
+    "sha256": "278e0e2f3db87c65af9b1b93c506135d9218af6932c60d6617d275e2e93e0e37",
+    "reference": "# reference = BUTLER ET AL. 2006 (APJ, 646, 505)"
+  },
+  "70Vir_1_LICK.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/70Vir_1_LICK.vels",
+    "sha256": "24a1eaeb8becd25986b39d168193cd2f6b6e6dde9e2578dc35862b3ab4dffaa7",
+    "reference": "# reference = BUTLER ET AL. 2006 (APJ, 646, 505)"
+  },
+  "GJ436_1_KECK.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/GJ436_1_KECK.vels",
+    "sha256": "5dd1d2322de1ecf782fe4c8a5d21f09114edc308588c8cd10a48624ae70c07dc",
+    "reference": "# reference = BUTLER ET AL. 2006 (APJ, 646, 505)"
+  },
+  "GJ179_1_KECK.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/GJ179_1_KECK.vels",
+    "sha256": "aaa01112caeccd8ddfb1d6173c16ad918dd2ca0077f558f69448e9d840e0793b",
+    "reference": "# reference = HOWARD ET AL. 2010 (2010, APJ, 721, 1467)"
+  },
+  "GJ674_1_3.6M.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/GJ674_1_3.6M.vels",
+    "sha256": "b99de5c479f8ed135af7905113a71d57e5415513657558a86f52066388f6b3b5",
+    "reference": "# reference = BONFILS ET AL. 2007 (A&A, 474, 293)"
+  },
+  "GJ581_1_3.6M.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/GJ581_1_3.6M.vels",
+    "sha256": "89d68741931bb9f42d10c0d2cc13989e68381e03f63c0a27b4d534bf4c8d0df1",
+    "reference": "# reference = MAYOR ET AL. 2009 (A&A, 507, 487)"
+  },
+  "GJ649_1_KECK.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/GJ649_1_KECK.vels",
+    "sha256": "d4db709d2dd41d462260fee54ddb4e68adc13a8e81f261bcd1e20e71fb20c356",
+    "reference": "# reference = JOHNSON ET AL. 2010 (PASP, 122, 149)"
+  },
+  "HD3651_2_HET.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/HD3651_2_HET.vels",
+    "sha256": "bb9ce1fb1e74c91b63789f68f1cf72124822caee83d90ec4ddf37893db2463c2",
+    "reference": "# reference = WITTENMYER ET AL. 2009 (APJS, 182, 97)"
+  },
+  "HD7924_1_KECK.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/HD7924_1_KECK.vels",
+    "sha256": "5fdbe578412578f42274f17ab8458552d7eb0ec389156ff28cb7e84d146a3f80",
+    "reference": "# reference = HOWARD ET AL. 2009 (APJ, 969, 75)"
+  },
+  "HD4208_1_KECK.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/HD4208_1_KECK.vels",
+    "sha256": "c6036e92602b81edd072f16ec3e0518a9a7b757e0112037ab0d04b9c66f1be0e",
+    "reference": "# reference = BUTLER ET AL. 2006 (APJ, 646, 505)"
+  },
+  "16CygB_1_LICK.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/16CygB_1_LICK.vels",
+    "sha256": "58a1c452c2973174718c688fef5cd16efc4da68630f651bed5de557ca5d92491",
+    "reference": "# reference = BUTLER ET AL. 2006 (APJ, 646, 505)"
+  },
+  "HD16417_2_AAT.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/HD16417_2_AAT.vels",
+    "sha256": "92fd981a17afd68a0e635e7e51dce1b7dda723c58da3a0749de77ca2327ea41b",
+    "reference": "# reference = O'TOOLE ET AL. 2009 (APJ, 697, 1263)"
+  },
+  "HD73526_1_AAT.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/HD73526_1_AAT.vels",
+    "sha256": "3d3984376338f50b55de7ec69bf4120c8465518f728442ef701329dd6fe25f8b",
+    "reference": "# reference = TINNEY ET AL. 2003 (APJ, 587, 423)"
+  },
+  "HD70642_1_AAT.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/HD70642_1_AAT.vels",
+    "sha256": "5b5046db32ac6675e86a2795f564ad1e15e52d138ae1941e322aab5676cb359e",
+    "reference": "# reference = BUTLER ET AL. 2006 (APJ, 646, 505)"
+  },
+  "HD39091_1_AAT.vels": {
+    "url": "https://raw.githubusercontent.com/stefano-meschiari/Systemic2/494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/HD39091_1_AAT.vels",
+    "sha256": "a2bda0e9506a83dc7cee66075680f0257e8c76f657028a895a24dbdd1c4c29bf",
+    "reference": "# reference = BUTLER ET AL. 2006 (APJ, 646, 505)"
+  }
+}

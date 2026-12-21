@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this software version and the original observational datasets used."
+title: "ExoValidate RV"
+version: "2.1.0"
+type: software
+authors:
+  - family-names: Kadam
+    given-names: Aayush
+keywords:
+  - radial velocity
+  - exoplanets
+  - model sensitivity
+license: MIT
+repository-code: "https://github.com/Aayush-Kadam/exovalidate-rv"

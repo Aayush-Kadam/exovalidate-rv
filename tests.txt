@@ -1,0 +1,35 @@
+test_extra (test_21.Release21.test_extra) ... ok
+test_kms (test_21.Release21.test_kms) ... ok
+test_partial (test_21.Release21.test_partial) ... ok
+test_reproduce (test_21.Release21.test_reproduce) ... ok
+test_unknown_units (test_21.Release21.test_unknown_units) ... ok
+test_zero (test_21.Release21.test_zero) ... ok
+test_block (test_forecast.Checks.test_block) ... ok
+test_budget (test_forecast.Checks.test_budget) ... ok
+test_future_values_unused (test_forecast.Checks.test_future_values_unused) ... ok
+test_predict_vs_conditional_gaussian (test_forecast.Checks.test_predict_vs_conditional_gaussian) ... ok
+test_reference (test_forecast.Checks.test_reference) ... ok
+test_reject (test_forecast.Checks.test_reject) ... ok
+test_replay (test_forecast.Checks.test_replay) ... ok
+test_tie (test_forecast.Checks.test_tie) ... ok
+test_two_group_reversal (test_forecast.Checks.test_two_group_reversal) ... ok
+test_bad_input (test_history.History.test_bad_input) ... ok
+test_divergence (test_history.History.test_divergence) ... ok
+test_future_blind (test_history.History.test_future_blind) ... ok
+test_missing_offset (test_history.History.test_missing_offset) ... ok
+test_schedule (test_history.History.test_schedule) ... ok
+test_simulation (test_history.History.test_simulation) ... ok
+test_sources (test_history.History.test_sources) ... ok
+test_condition (test_release.Release.test_condition) ... ok
+test_duplicate (test_release.Release.test_duplicate) ... ok
+test_example (test_release.Release.test_example) ... ok
+test_missing (test_release.Release.test_missing) ... ok
+test_near_tie (test_release.Release.test_near_tie) ... ok
+test_random_correlated_blocks (test_release.Release.test_random_correlated_blocks) ... ok
+test_reorder (test_release.Release.test_reorder) ... ok
+test_time (test_release.Release.test_time) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 4.986s
+
+OK
