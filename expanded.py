@@ -1,7 +1,8 @@
 """Rebuild all 25 histories. New raw files stay in the local cache."""
-import json, hashlib, io, csv
+import json, hashlib, io, csv, os, re, tempfile
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import build_opener, HTTPRedirectHandler
+from urllib.error import HTTPError
 from benchmark import read,sources
 from exovalidate.history import replay
 from simulation import auc
@@ -16,15 +17,85 @@ def parse(s):
     return t[k],np.repeat('single',len(k)),e[k]*scale,y[k]*scale
 
 
-def retrieve(name,spec):
-    f = Path('.cache')/name
-    if not f.exists():
-        f.parent.mkdir(exist_ok=True)
-        f.write_bytes(urlopen(spec['url'],timeout=40).read())
-    raw = f.read_text(encoding='utf8').strip()
-    if hashlib.sha256(raw.encode()).hexdigest()!=spec['sha256']:
-        raise ValueError('Source mismatch: '+name)
+# Frozen, commit-pinned benchmark provenance (all 20 original manifest entries).
+SOURCE_ROOT = ("https://raw.githubusercontent.com/stefano-meschiari/Systemic2/"
+               "494eaf1f6aea910591e7b4c1b39391614063185f/datafiles/")
+# The original source Git tree's largest listed file is 17,157 bytes.
+MAX_SOURCE_BYTES = 64 * 1024
+
+
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise HTTPError(req.full_url, code, "Source redirect rejected", headers, fp)
+
+
+def validate_source(name, spec):
+    if not isinstance(name, str) or not re.fullmatch(r"[A-Za-z0-9_][A-Za-z0-9_.-]*\.vels", name):
+        raise ValueError("Invalid source basename")
+    if ".." in name or spec.get("url") != SOURCE_ROOT + name:
+        raise ValueError("Source URL outside frozen repository and path")
+    if not isinstance(spec.get("sha256"), str) or not re.fullmatch(r"[a-f0-9]{64}", spec["sha256"]):
+        raise ValueError("Invalid source digest")
+
+
+def read_bounded(stream):
+    data = stream.read(MAX_SOURCE_BYTES + 1)
+    if len(data) > MAX_SOURCE_BYTES:
+        raise ValueError("Source exceeds size limit")
+    return data
+
+
+def verify_source(data, digest):
+    # Preserve the original read_text() universal-newline and strip semantics.
+    raw = data.decode("utf-8").replace("\r\n", "\n").replace("\r", "\n").strip()
+    if hashlib.sha256(raw.encode()).hexdigest() != digest:
+        raise ValueError("Source mismatch")
     return parse(raw)
+
+
+def read_cache(f, digest):
+    if f.is_symlink() or not f.is_file():
+        raise ValueError("Cache is not a regular file")
+    with f.open("rb") as stream:
+        return verify_source(read_bounded(stream), digest)
+
+
+def retrieve(name, spec):
+    validate_source(name, spec)
+    cache = Path(".cache")
+    if cache.is_symlink():
+        raise ValueError("Cache directory must not be a symlink")
+    f = cache / name
+    if f.exists() or f.is_symlink():
+        return read_cache(f, spec["sha256"])
+
+    opener = build_opener(NoRedirect())
+    with opener.open(spec["url"], timeout=40) as response:
+        if response.geturl() != spec["url"]:
+            raise ValueError("Unexpected source URL")
+        data = read_bounded(response)
+    result = verify_source(data, spec["sha256"])
+    cache.mkdir(exist_ok=True)
+    if cache.is_symlink():
+        raise ValueError("Cache directory must not be a symlink")
+
+    # Same-directory temporary file and atomic link publish; link never overwrites.
+    # If a concurrent valid writer wins, verify its cache instead of overwriting it.
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(dir=cache, prefix=".source-", delete=False) as out:
+            temporary = Path(out.name)
+            out.write(data)
+            out.flush()
+            os.fsync(out.fileno())
+        try:
+            os.link(temporary, f)
+        except FileExistsError:
+            return read_cache(f, spec["sha256"])
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
+    return result
 
 
 def rebuild():
